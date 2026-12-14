@@ -1,0 +1,25 @@
+Breadth first search Algorithm
+1:START
+2:Initialize all vertices as unvisited.
+3:Create an empty queue Q.
+4:Mark the starting vertex as visited.
+5:Insert the starting vertex into Q.
+6:WHILE Q is not empty, repeat
+  Remove the front vertex from Q.
+  Visit or display the vertex.
+  FOR each adjacent vertex:
+  IF the adjacent vertex is unvisited:
+  i. Mark it as visited.
+  ii. Insert it into Q.
+7: STOP
+
+Depth first search Algorithm 
+1:START
+2:Initialize all vertices as unvisited.
+3:Visit the starting vertex.
+4:Mark the starting vertex as visited.
+5:FOR each adjacent vertex:
+  IF the adjacent vertex is unvisited:
+  Call DFS(G, adjacent vertex).
+6:Backtrack when there are no more unvisited adjacent vertices.
+7:STOP
